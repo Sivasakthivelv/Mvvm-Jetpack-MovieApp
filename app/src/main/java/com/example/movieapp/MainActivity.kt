@@ -7,6 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.hilt.navigation.compose.hiltViewModel
 import com.example.movieapp.presentation.home.HomeScreen
 import com.example.movieapp.presentation.home.HomeViewModel
+import com.example.movieapp.presentation.navagation.AppNavigation
 import com.example.movieapp.ui.theme.MovieAppTheme
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -17,10 +18,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             MovieAppTheme {
-                val viewModel: HomeViewModel = hiltViewModel()
-                HomeScreen(viewModel)
-                //LoginScreen()
-                //AppNavigation()
+                AppNavigation()
             }
         }
     }

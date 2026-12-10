@@ -91,8 +91,11 @@ fun HomeScreen(
 ) {
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
     LaunchedEffect(Unit) {
-        viewModel.loadInitialMovies()
-        viewModel.LoadRecommendedMovie()
+        if (uiState.horizontalMovies.isEmpty() && uiState.verticalMovies.isEmpty()){
+            viewModel.loadInitialMovies()
+            viewModel.LoadRecommendedMovie()
+        }
+
     }
     LazyColumn(
         modifier = Modifier
