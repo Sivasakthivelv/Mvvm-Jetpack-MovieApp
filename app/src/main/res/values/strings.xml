@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Movie App</string>
+    <string name="welcome_msg">Welcome To MovieApp</string>
+    <string name="login">Login</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="password">Password</string>
+    <string name="recommendedMovie">Recommended Movies</string>
+    <string name="recommendedSeries">Recommended Series</string>
+    <string name="seeAll">See All ></string>
+</resources>
